@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#F1F0EB">
 <title>Ashima Chauhan — AI Automation & Integrations Specialist</title>
 <meta name="description" content="Portfolio of Ashima Chauhan, AI Automation & Integrations Specialist at Sunrise International. AI voice agents, workflow automation, CRM and API integrations.">
 <meta property="og:title" content="Ashima Chauhan — AI Automation & Integrations Specialist">
@@ -17,8 +18,10 @@
 :root{--bg:#F1F0EB;--bg2:#FAF9F6;--ink:#171717;--mute:#66635F;--red:#B81D38;--butter:#FDE68A;--char:#252525;--white:#fff;
 --anton:'Anton','Impact',sans-serif;--serif:'Instrument Serif',Georgia,serif;--script:'Pinyon Script',cursive;--sans:'DM Sans',system-ui,sans-serif;--pad:clamp(20px,5vw,72px)}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:70px}
-body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.6;overflow-x:hidden}
+html{scroll-behavior:smooth;scroll-padding-top:70px;overflow-x:hidden;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.6;overflow-x:hidden;-webkit-tap-highlight-color:transparent}
+button,a,summary{touch-action:manipulation}
+img,svg{max-width:100%}
 a{color:inherit;text-decoration:none}
 ul{list-style:none}
 :focus-visible{outline:2px solid var(--red);outline-offset:3px}
@@ -35,7 +38,7 @@ nav ul{display:flex;gap:34px}
 nav ul a{font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;position:relative;padding:4px 0}
 nav ul a::after{content:"";position:absolute;left:0;bottom:0;height:1px;width:100%;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .3s}
 nav ul a:hover::after,nav ul a.on::after{transform:scaleX(1)}
-.burger{display:none;background:none;border:0;font:inherit;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;padding:6px}
+.burger{display:none;background:none;border:0;font:inherit;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;padding:12px 0 12px 16px;min-height:44px}
 /* ===== HERO ===== */
 #hero{position:relative;min-height:92vh;padding:84px var(--pad) 0;overflow:hidden;display:flex;flex-direction:column;align-items:center}
 .hero-fade{transition:opacity .1s linear}
@@ -118,7 +121,7 @@ dt{color:var(--mute);font-size:.72rem;letter-spacing:.12em;text-transform:upperc
 .proj-f .arrow{color:var(--ink)}
 button.arrow{background:none;border:0;border-bottom:1px solid var(--red);cursor:pointer;font-family:var(--sans);color:var(--ink)}
 .proj-f .arrow:hover i,.proj:hover .arrow i{transform:translateX(6px)}
-dialog{border:0;padding:0;margin:auto;width:min(720px,92vw);max-height:90vh;overflow:auto;background:var(--bg2);color:var(--ink);box-shadow:0 30px 80px rgba(0,0,0,.4)}
+dialog{border:0;padding:0;margin:auto;width:min(720px,92vw);max-height:90vh;max-height:90dvh;overflow:auto;overscroll-behavior:contain;background:var(--bg2);color:var(--ink);box-shadow:0 30px 80px rgba(0,0,0,.4)}
 dialog::backdrop{background:rgba(23,23,23,.6)}
 dialog[open]{animation:dlg .35s cubic-bezier(.2,.7,.2,1)}
 @keyframes dlg{from{opacity:0;transform:translateY(24px)}}
@@ -127,7 +130,7 @@ dialog[open]{animation:dlg .35s cubic-bezier(.2,.7,.2,1)}
 .dlg-b h3{font-family:var(--serif);font-weight:400;font-size:clamp(2rem,5vw,3rem);line-height:1;margin:6px 0 14px}
 .dlg-b h4{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);font-weight:500;margin:22px 0 8px}
 .dlg-b p{color:#3b3936;max-width:60ch}
-.dlg-x{position:absolute;top:10px;right:14px;background:var(--ink);color:#fff;border:0;width:40px;height:40px;border-radius:50%;font-size:1.3rem;cursor:pointer;transition:background .3s}
+.dlg-x{position:absolute;top:10px;right:14px;background:var(--ink);color:#fff;border:0;width:44px;height:44px;border-radius:50%;font-size:1.3rem;cursor:pointer;transition:background .3s}
 .dlg-x:hover{background:var(--red)}
 .dlg-b .btn{margin-top:26px;padding:16px 28px}
 .ct-mail{font-family:var(--serif);font-size:clamp(1.3rem,3.5vw,1.9rem);margin-top:14px;word-break:break-all;color:var(--red)}
@@ -140,7 +143,7 @@ dialog[open]{animation:dlg .35s cubic-bezier(.2,.7,.2,1)}
 .track-s::-webkit-scrollbar{display:none}
 .track-s::after{content:"";flex:0 0 1px}
 .track-s.drag{scroll-snap-type:none;cursor:grabbing;user-select:none}
-.track-s .proj{flex:0 0 clamp(290px,30vw,440px);scroll-snap-align:start;margin-top:0!important}
+.track-s .proj{flex:0 0 min(86vw,clamp(290px,30vw,440px));scroll-snap-align:start;margin-top:0!important}
 .track-s:focus-visible{outline-offset:-6px}
 .s-ctrl{display:flex;align-items:center;gap:14px;margin-top:6px}
 .s-btn{width:54px;height:54px;border-radius:50%;border:2px solid var(--ink);background:transparent;font-size:1.3rem;cursor:pointer;color:var(--ink);transition:background .25s,color .25s,transform .25s,opacity .25s}
@@ -315,25 +318,87 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:100;op
 .grid{grid-template-columns:repeat(2,1fr)}.proj:nth-child(3n+2){margin-top:0}.proj:nth-child(2n){margin-top:44px}
 .intro{width:30%;bottom:12%}.expert{width:28%}.side.l{display:none}
 .skills{grid-template-columns:1fr}}
+/* Stacked hero: phones in portrait AND phones turned sideways */
+@media(max-width:768px),(orientation:landscape) and (max-height:520px) and (pointer:coarse){
+#hero{min-height:auto;padding-bottom:30px}
+.hero-title h1{font-size:clamp(2.6rem,min(17.5vw,16vh),8rem)}
+.stage{display:flex;flex-direction:column;align-items:center;gap:16px;margin-top:0;height:auto}
+.layer,.dock{position:relative!important;inset:auto!important;left:auto;right:auto;top:auto;bottom:auto;margin:0;transform:none}
+.portrait{order:1;width:min(66vw,290px)!important;height:auto!important;aspect-ratio:630/1200;margin:0 auto!important;animation:rise 1s .4s both}
+.intro,.expert{order:2;width:100%;max-width:420px;animation:none;transform:none}
+.dock{order:3;animation:none;overflow:visible;flex-wrap:wrap;justify-content:center;max-width:100%;padding:12px;gap:8px}
+.dock button{width:46px;height:46px}
+.dock button::after{display:none}
+.side,.note,.star,.badge{display:none}
+.stage .bubble{display:block;position:fixed!important;left:0!important;right:0!important;top:auto!important;bottom:calc(22px + env(safe-area-inset-bottom))!important;margin:0 auto!important;width:max-content;max-width:86vw;text-align:center;transform-origin:center bottom;z-index:140}
+.bubble::after{display:none}
+.dogw{order:2;width:112px;align-self:center;animation:none}
+}
+/* Phone turned sideways: portrait on the left, cards beside it */
+@media(orientation:landscape) and (max-height:520px) and (pointer:coarse){
+#hero{padding-top:66px}
+.hero-title .script{font-size:clamp(1.6rem,4vw,2.4rem)}
+.stage{flex-direction:row;flex-wrap:wrap;justify-content:center;align-items:flex-end;gap:14px 20px}
+.portrait{order:1;width:auto!important;height:min(76vh,320px)!important;aspect-ratio:630/1200;margin:0!important}
+.intro,.expert{order:2;flex:1 1 200px;width:auto;max-width:290px}
+.dock{order:3;width:100%}
+.dogw{order:2}
+}
 @media(max-width:768px){
 .sleepdog{position:relative;right:auto;margin:30px auto 0;width:150px}
 .burger{display:block}
 nav ul{position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:var(--bg2);padding:8px var(--pad) 18px;display:none;box-shadow:0 14px 20px rgba(0,0,0,.1)}
-nav ul.open{display:flex}nav ul a{display:block;padding:12px 0}
-#hero{min-height:auto;padding-bottom:30px}
-.hero-title h1{font-size:clamp(2.6rem,17.5vw,8rem)}
-.stage{display:flex;flex-direction:column;align-items:center;gap:16px;margin-top:0;height:auto}
-.layer,.dock{position:relative!important;inset:auto!important;left:auto;right:auto;top:auto;bottom:auto;margin:0;transform:none}
-.portrait{order:1;width:min(78%,360px)!important;height:auto!important;aspect-ratio:474/814;margin:0 auto!important;animation:rise 1s .4s both}
-.intro,.expert{order:2;width:100%;max-width:420px;animation:none;transform:none}
-.dock{order:3;animation:none;overflow-x:auto;max-width:100%;justify-content:flex-start;padding-top:22px}
-.dock button::after{display:none}
-.side,.note,.star,.badge,.bubble{display:none}
-.dogw{order:2;width:112px;align-self:center;animation:none}
+nav ul.open{display:flex}nav ul a{display:block;padding:14px 0;font-size:.85rem}
 .flow::before{display:none}.node{flex-basis:100%}
-.about-grid{grid-template-columns:1fr}.frame{max-width:380px}
+.about-grid{grid-template-columns:1fr;margin-top:40px}
+.frame{max-width:380px;width:100%;margin:0 auto 64px}
+.circle{top:-16px;left:-10px;width:70px;height:70px}
 .grid{grid-template-columns:1fr}.proj:nth-child(n){margin-top:0}
-dl div{grid-template-columns:100px 1fr}}
+dl div{grid-template-columns:120px 1fr}
+.track-s{gap:18px}
+.panel{padding:22px}
+.panel li{font-size:1.05rem}
+.label{font-size:.78rem}
+.tags span{font-size:.76rem;padding:4px 10px}
+.proj-f{font-size:.8rem;gap:10px}
+.proj p{font-size:.95rem}
+.node small{font-size:.72rem}
+.hint{font-size:.7rem}
+.erow{padding-inline:2px}
+.links a,.links span{font-size:1.3rem}
+.s-btn{width:50px;height:50px}
+.s-bar{margin:0 4px}
+footer{flex-direction:column;gap:6px}
+body::after{display:none}
+}
+@media(max-width:480px){
+dl div{grid-template-columns:1fr;gap:2px}
+dl dt{padding-top:0}
+.ct-acts .btn{flex:1 1 100%;justify-content:center}
+.btn{padding:18px 28px}
+.dock button{width:42px;height:42px}
+.dock{display:grid;grid-template-columns:repeat(4,42px);justify-content:center;gap:10px}
+}
+/* Touch screens have no hover: stop taps from leaving cards "stuck" in their hover state */
+@media(hover:none){
+body::after{display:none}
+.proj:hover{transform:none;border-color:rgba(0,0,0,.1);box-shadow:none}
+.proj:hover .vis svg{transform:none}
+.proj:hover .tags span{border-color:rgba(0,0,0,.2);color:inherit;font-weight:400}
+.proj:hover .vis::after{rotate:5deg}
+.erow:hover::before{transform:scaleX(0)}
+.erow:hover .yr2{translate:none}
+.erow:hover .cap-i{transform:none}
+.expert:hover,.intro:hover{rotate:0deg}
+.btn:hover{transform:none;background:var(--ink)}
+.btn:hover i{transform:none}
+.btn.alt:hover{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.node:hover{transform:none;box-shadow:5px 5px 0 var(--ink)}
+.s-btn:hover:not(:disabled){background:transparent;border-color:var(--ink);color:var(--ink);transform:none}
+.ch:hover{translate:none;color:inherit}
+.panel li:hover{background:transparent;color:inherit;border-color:currentColor}
+}
+html:has(dialog[open]){overflow:hidden}
 @media(prefers-reduced-motion:reduce){
 *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
 .track{animation:none}.ch,.rv,.dock button{opacity:1;transform:none}}
@@ -636,7 +701,7 @@ const ok=v=>v&&!v.startsWith("YOUR_");
 /* ---- project slider ---- */
 const trk=$("#projects"),sPrev=$("#sPrev"),sNext=$("#sNext"),sBar=$("#sBar"),sCt=$("#sCt");
 let held=false,inView=false;
-const stepW=()=>{const c=trk.querySelector(".proj");return c.offsetWidth+28};
+const stepW=()=>{const c=trk.querySelector(".proj");return c.offsetWidth+(parseFloat(getComputedStyle(trk).columnGap)||28)};
 const go=d=>trk.scrollBy({left:d*stepW(),behavior:reduce?"auto":"smooth"});
 function upd(){
   const max=trk.scrollWidth-trk.clientWidth,x=trk.scrollLeft,n=projects.length;
@@ -647,6 +712,7 @@ function upd(){
 trk.addEventListener("scroll",()=>requestAnimationFrame(upd),{passive:true});addEventListener("resize",upd);
 sPrev.addEventListener("click",()=>{held=true;go(-1)});sNext.addEventListener("click",()=>{held=true;go(1)});
 trk.addEventListener("keydown",e=>{if(e.key==="ArrowRight"){e.preventDefault();held=true;go(1)}else if(e.key==="ArrowLeft"){e.preventDefault();held=true;go(-1)}});
+trk.addEventListener("touchstart",()=>{held=true},{passive:true});
 /* mouse drag (touch uses native swipe) */
 let dx0=0,sl0=0,dragging=false,moved=false;
 trk.addEventListener("pointerdown",e=>{if(e.pointerType!=="mouse"||e.button!==0)return;dragging=true;moved=false;dx0=e.clientX;sl0=trk.scrollLeft});
@@ -716,6 +782,7 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const 
 document.querySelectorAll(".rv").forEach(el=>io.observe(el));
 
 /* ---- nav state + hero fade (single rAF-throttled scroll handler) ---- */
+const stacked=matchMedia("(max-width:768px),(orientation:landscape) and (max-height:520px) and (pointer:coarse)");
 const head=$("header"),fade=$(".hero-fade"),links=[...document.querySelectorAll("nav ul a")];
 const secs=links.map(a=>document.querySelector(a.getAttribute("href")));
 let tick=false;
@@ -723,13 +790,14 @@ function onScroll(){
   if(tick)return;tick=true;
   requestAnimationFrame(()=>{
     const y=scrollY;head.classList.toggle("solid",y>40);
-    if(!reduce&&y<innerHeight*1.2){const k=Math.min(y/(innerHeight*.9),1);fade.style.opacity=1-k*.6;fade.style.transform=`scale(${1-k*.04})`}
+    if(!reduce&&!stacked.matches&&y<innerHeight*1.2){const k=Math.min(y/(innerHeight*.9),1);fade.style.opacity=1-k*.6;fade.style.transform=`scale(${1-k*.04})`}
     const mark=y+innerHeight*.35;
     links.forEach((a,i)=>a.classList.toggle("on",secs[i].offsetTop<=mark&&secs[i].offsetTop+secs[i].offsetHeight>mark));
     tick=false;
   });
 }
 addEventListener("scroll",onScroll,{passive:true});onScroll();
+stacked.addEventListener("change",()=>{fade.style.opacity="";fade.style.transform="";onScroll()});
 
 /* ---- hero: click Ashima for a quip + confetti ---- */
 const pt=$("#pt"),bub=$("#bub");
